@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_background">
+
+    <TextView
+        android:id="@+id/titleStudyPlannerMini"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="StudyPlannerMini"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="40dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/inputCardStudyPlanner"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp"
+        android:layout_marginTop="26dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/titleStudyPlannerMini"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+            <EditText
+                android:id="@+id/editTotalHours"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Total Study Hours"
+                android:inputType="numberDecimal"
+                android:background="@drawable/rounded_input"
+                android:padding="10dp"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/editDays"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Number of Days"
+                android:inputType="number"
+                android:background="@drawable/rounded_input"
+                android:padding="10dp"
+                android:layout_marginBottom="14dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnCalculateStudy"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="CALCULATE"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/blue_gradient"
+                android:textSize="19sp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/resultCardStudy"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp"
+        android:layout_marginTop="30dp"
+        app:cardCornerRadius="14dp"
+        app:cardElevation="6dp"
+        app:cardBackgroundColor="#EDE7F6"
+        app:layout_constraintTop_toBottomOf="@id/inputCardStudyPlanner"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+            <TextView
+                android:id="@+id/textStudyResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Study plan will appear here."
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:gravity="center"
+                android:layout_marginBottom="10dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnCopyStudy"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="COPY"
+                android:background="@drawable/blue_gradient"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:visibility="gone"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnShareStudy"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="SHARE"
+                android:background="@drawable/blue_gradient"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp"
+                android:visibility="gone"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnResetStudy"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="RESET"
+                android:background="@drawable/blue_gradient"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
